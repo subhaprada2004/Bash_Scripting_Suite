@@ -1,0 +1,33 @@
+========== SYSTEM SUMMARY REPORT ==========
+Report generated on: Sun Nov  9 05:33:28 UTC 2025
+
+🖥  HOSTNAME: Subhaprada
+🧰  OS VERSION: Ubuntu 24.04.3 LTS
+⏱  SYSTEM UPTIME: up 16 minutes
+
+💾  MEMORY USAGE:
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       509Mi       7.1Gi       3.5Mi       156Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+💽  DISK USAGE:
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         475G  231G  244G  49% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.3G  955G   1% /
+none            3.9G   80K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.8G  2.7M  3.8G   1% /init
+none            3.9G  544K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   76K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   76K  3.9G   1% /mnt/wslg/doc
+C:\             475G  231G  244G  49% /mnt/c
+tmpfs           779M   20K  779M   1% /run/user/1000
+
+👤  LOGGED-IN USERS:
+subha    pts/1        2025-11-09 05:19
+
+===========================================
